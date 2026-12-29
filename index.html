@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<!--
+  MELO & FERNANDES ADVOCACIA E CONSULTORIA
+  Landing page trabalhista e previdenciária
+
+  COMO ESTE ARQUIVO FUNCIONA
+  - O atributo data-publico do <html> diz qual público está ativo ("trabalhador" ou "empresa").
+  - Todo elemento com data-only="trabalhador" ou data-only="empresa" só aparece para aquele público.
+  - A classe "troca" empilha as duas versões no mesmo lugar, por isso a página não pula na troca.
+
+  ÍNDICE
+   1. Cabeçalho            7. Quem somos
+   2. Hero                 8. Atendimento (formulário)
+   3. Situações            9. Dúvidas frequentes
+   4. Faixa de prazo      10. Chamada final
+   5. Como é o atendimento 11. Rodapé
+   6. Diferenciais        12. Botões fixos e ícones
+-->
+<html lang="pt-BR" data-publico="trabalhador">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <!-- ===== SEO ===== -->
+  <title>Advocacia trabalhista e previdenciária em Jundiaí | Melo &amp; Fernandes</title>
+  <meta name="description" content="Atendimento trabalhista e previdenciário em Jundiaí, SP, para trabalhadores e empresas. Conte sua situação em um minuto e fale com um advogado em linguagem simples.">
+  <link rel="canonical" href="https://ricparolin.github.io/melo-fernandes-advocacia/">
+  <meta name="theme-color" content="#F4F1EA">
+
+  <!-- ===== Compartilhamento (WhatsApp, Instagram, Facebook) =====
+       Os endereços precisam ser completos. Ao migrar para domínio próprio, atualize aqui. -->
+  <meta property="og:url" content="https://ricparolin.github.io/melo-fernandes-advocacia/">
+  <meta property="og:image" content="https://ricparolin.github.io/melo-fernandes-advocacia/assets/graficos/og-image.jpg">
+  <meta name="twitter:image" content="https://ricparolin.github.io/melo-fernandes-advocacia/assets/graficos/og-image.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Melo &amp; Fernandes Advocacia e Consultoria">
+  <meta property="og:title" content="Advocacia trabalhista e previdenciária | Melo &amp; Fernandes">
+  <meta property="og:description" content="Para trabalhadores e empresas. Conte sua situação e fale com um advogado.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- ===== Ícones do navegador ===== -->
+  <link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- ===== Fontes e estilo ===== -->
+  <link rel="preload" href="assets/fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jost-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Avisa o CSS que há JavaScript. Sem ele, a página aparece completa e sem animações. -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+
+  <!-- ===== Dados estruturados para o Google ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Melo & Fernandes Advocacia e Consultoria",
+    "description": "Advocacia trabalhista e previdenciária para trabalhadores e empresas.",
+    "url": "https://ricparolin.github.io/melo-fernandes-advocacia/",
+    "image": "https://ricparolin.github.io/melo-fernandes-advocacia/assets/graficos/og-image.jpg",
+    "telephone": "+55-11-99664-0520",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Barão de Teffé, 1000, Ed. Campos Elizios, Sala 131, Jd. Ana Maria",
+      "addressLocality": "Jundiaí",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "areaServed": "BR",
+    "knowsAbout": ["Direito do Trabalho", "Direito Previdenciário", "Direito Civil", "Direito de Família", "Consultoria empresarial"],
+    "sameAs": ["https://www.instagram.com/meloefernandesadv/"],
+    "employee": [
+      { "@type": "Person", "name": "Alexandre Gustavo Melo da Silva", "jobTitle": "Advogado", "identifier": "OAB/SP 504.969", "email": "alexandregustavo53@gmail.com" },
+      { "@type": "Person", "name": "Letícia Fernandes Santos", "jobTitle": "Advogada", "identifier": "OAB/SP 431.260", "email": "leticiafernandess@aasp.org.br" }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Barra dourada que mostra o quanto da página já foi lido -->
+  <div class="progresso-pagina" aria-hidden="true"></div>
+
+
+  <!-- ============================================================
+       1. CABEÇALHO
+       ============================================================ -->
+  <header class="cabecalho" id="topo">
+    <div class="container cabecalho__interno">
+      <a class="cabecalho__logo" href="#topo" aria-label="Melo &amp; Fernandes, voltar ao início">
+        <picture>
+          <source srcset="assets/logos/logo-escuro.webp" type="image/webp">
+          <img src="assets/logos/logo-escuro.png" width="958" height="360" alt="Melo &amp; Fernandes Advocacia e Consultoria">
+        </picture>
+      </a>
+
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-botao__texto">Menu</span>
+        <span class="menu-botao__tracos" aria-hidden="true"></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a class="link" href="#situacoes">Situações</a>
+        <a class="link" href="#como-funciona">Atendimento</a>
+        <a class="link" href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <a class="botao botao--contorno cabecalho__cta" href="#triagem" data-track="cta_cabecalho">Falar com um advogado</a>
+    </div>
+  </header>
+
+
+  <main id="conteudo" tabindex="-1">
+
+    <!-- ============================================================
+         2. HERO
+         ============================================================ -->
+    <section class="hero" aria-label="Apresentação">
+      <div class="container hero__grade">
+
+        <!-- Linhas douradas da marca (decorativas) -->
+        <span class="hero__linha hero__linha--h" aria-hidden="true"></span>
+        <span class="hero__linha hero__linha--v" aria-hidden="true"></span>
+
+        <!-- Seletor de público: troca todo o conteúdo com data-only -->
+        <fieldset class="seletor hero__seletor">
+          <legend class="so-leitor">Para quem é o atendimento?</legend>
+          <span class="seletor__indicador" aria-hidden="true"></span>
+          <label class="seletor__opcao">
+            <input type="radio" name="publico-hero" value="trabalhador" data-seletor checked>
+            <span>Sou trabalhador</span>
+          </label>
+          <label class="seletor__opcao">
+            <input type="radio" name="publico-hero" value="empresa" data-seletor>
+            <span>Tenho uma empresa</span>
+          </label>
+        </fieldset>
+
+        <!-- Texto para o trabalhador -->
+        <div class="hero__bloco" data-only="trabalhador">
+          <h1 class="hero__titulo" data-palavras>Você tem direitos no trabalho e no INSS. Vamos descobrir quais deles estão sendo respeitados.</h1>
+          <div class="hero__acao">
+            <p class="hero__texto">Conte sua situação em um minuto. Um advogado analisa o seu caso e explica, em linguagem simples, quais são os seus caminhos.</p>
+            <div class="hero__botoes">
+              <a class="botao botao--principal" href="#triagem" data-track="cta_hero">Analisar meu caso</a>
+              <a class="botao botao--contorno" href="https://wa.me/5511996640520?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Melo%26Fernandes%20e%20gostaria%20de%20falar%20com%20um%20advogado." target="_blank" rel="noopener" data-whatsapp="hero" data-track="whatsapp_hero">Chamar no WhatsApp</a>
+            </div>
+            <p class="hero__nota">Cada caso é único. Conte o que aconteceu e a gente diz o que isso significa.</p>
+          </div>
+        </div>
+
+        <!-- Texto para a empresa -->
+        <div class="hero__bloco" data-only="empresa">
+          <h1 class="hero__titulo" data-palavras>Sua empresa resolve o risco trabalhista antes que ele vire processo.</h1>
+          <div class="hero__acao">
+            <p class="hero__texto">Consultoria preventiva, defesa em reclamações e orientação para RH e sócios, com respostas diretas que você consegue aplicar.</p>
+            <div class="hero__botoes">
+              <a class="botao botao--principal" href="#triagem" data-track="cta_hero">Falar sobre minha empresa</a>
+              <a class="botao botao--contorno" href="https://wa.me/5511996640520?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Melo%26Fernandes%20e%20gostaria%20de%20falar%20com%20um%20advogado." target="_blank" rel="noopener" data-whatsapp="hero" data-track="whatsapp_hero">Chamar no WhatsApp</a>
+            </div>
+            <p class="hero__nota">Cada empresa tem uma rotina. Conte a sua e a gente indica onde está o risco.</p>
+          </div>
+        </div>
+
+        <!-- Personagem: uma pose para cada público -->
+        <div class="hero__figura">
+          <div class="hero__cruz" aria-hidden="true"></div>
+          <div class="hero__personagem troca">
+            <picture data-only="trabalhador">
+              <source type="image/webp" srcset="assets/personagem/personagem-apontando-espelhado-p.webp 339w, assets/personagem/personagem-apontando-espelhado.webp 617w" sizes="(min-width: 960px) 260px, (min-width: 720px) 212px, 180px">
+              <img src="assets/personagem/personagem-apontando-espelhado.png" width="617" height="1400" fetchpriority="high" alt="Personagem do escritório, um advogado de barba e terno azul-marinho, apontando para o convite ao lado">
+            </picture>
+            <picture data-only="empresa">
+              <source type="image/webp" srcset="assets/personagem/personagem-joinha-espelhado-p.webp 305w, assets/personagem/personagem-joinha-espelhado.webp 554w" sizes="(min-width: 960px) 260px, (min-width: 720px) 212px, 180px">
+              <img src="assets/personagem/personagem-joinha-espelhado.png" width="554" height="1285" alt="Personagem do escritório, um advogado de barba e terno azul-marinho, fazendo sinal de positivo">
+            </picture>
+          </div>
+        </div>
+
+        <!-- Selos de confiança -->
+        <ul class="hero__selos">
+          <li>
+            <svg class="icone" aria-hidden="true"><use href="#i-usuario"></use></svg>
+            <span class="troca">
+              <span data-only="trabalhador">Análise individual do seu caso</span>
+              <span data-only="empresa">Prevenção e defesa no mesmo escritório</span>
+            </span>
+          </li>
+          <li>
+            <svg class="icone" aria-hidden="true"><use href="#i-conversa"></use></svg>
+            <span>Linguagem clara, sem juridiquês</span>
+          </li>
+          <li>
+            <svg class="icone" aria-hidden="true"><use href="#i-sigilo"></use></svg>
+            <span>Atendimento sigiloso</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         3. SITUAÇÕES
+         Cada cartão leva ao formulário com o assunto preenchido.
+         O texto de data-assunto precisa ser IGUAL ao value da opção
+         correspondente na etapa 1 do formulário (seção 8).
+         ============================================================ -->
+    <section class="secao situacoes" id="situacoes" aria-labelledby="situacoes-titulo">
+      <div class="container">
+        <div class="secao__topo" data-revela>
+          <h2 class="titulo troca" id="situacoes-titulo">
+            <span data-only="trabalhador">Alguma dessas situações é a sua?</span>
+            <span data-only="empresa">Qual destes assuntos está na sua mesa?</span>
+          </h2>
+          <p class="secao__apoio">Toque na que mais se parece com o seu caso. Levamos você direto ao atendimento.</p>
+        </div>
+
+        <div class="troca">
+
+          <!-- Cartões do trabalhador -->
+          <ul class="cartoes" data-only="trabalhador">
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Demissão e verbas rescisórias" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-demissao"></use></svg>
+                <h3>Demissão e verbas rescisórias</h3>
+                <p>Valores que faltaram, atrasaram ou vieram errados na saída.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Horas extras e jornada" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-jornada"></use></svg>
+                <h3>Horas extras e jornada</h3>
+                <p>Trabalho além do horário, intervalo cortado ou ponto alterado.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Insalubridade ou periculosidade" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-insalubridade"></use></svg>
+                <h3>Insalubridade ou periculosidade</h3>
+                <p>Ruído, calor, produtos químicos ou risco sem o adicional.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Acidente ou doença do trabalho" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-acidente"></use></svg>
+                <h3>Acidente ou doença do trabalho</h3>
+                <p>Problema de saúde causado ou agravado pela atividade.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Benefício do INSS negado" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-inss"></use></svg>
+                <h3>Benefício do INSS negado</h3>
+                <p>Pedido recusado, cortado ou parado sem explicação clara.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Aposentadoria" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-aposentadoria"></use></svg>
+                <h3>Aposentadoria</h3>
+                <p>Dúvida sobre tempo, regra aplicada ou valor do benefício.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Trabalho sem carteira assinada" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-sem-carteira"></use></svg>
+                <h3>Trabalho sem carteira assinada</h3>
+                <p>Rotina de empregado, mas sem registro ou com registro parcial.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Assédio ou pressão" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-assedio"></use></svg>
+                <h3>Assédio ou pressão</h3>
+                <p>Humilhação, ameaça ou cobrança que passou do limite.</p>
+              </a>
+            </li>
+          </ul>
+
+          <!-- Cartões da empresa -->
+          <ul class="cartoes" data-only="empresa">
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Recebi uma reclamação trabalhista" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-reclamacao"></use></svg>
+                <h3>Recebi uma reclamação trabalhista</h3>
+                <p>Entender o pedido, o prazo e os documentos da defesa.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Prevenção de ações" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-prevencao"></use></svg>
+                <h3>Prevenção de ações</h3>
+                <p>Identificar pontos de risco na rotina e corrigir a tempo.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Contratos e rotinas de RH" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-contratos"></use></svg>
+                <h3>Contratos e rotinas de RH</h3>
+                <p>Admissão, políticas internas e documentos em ordem.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Demissões e reestruturação" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-desligamentos"></use></svg>
+                <h3>Demissões e reestruturação</h3>
+                <p>Planejar desligamentos com cuidado e documentação.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Fiscalização ou notificação" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-fiscalizacao"></use></svg>
+                <h3>Fiscalização ou notificação</h3>
+                <p>Responder ao órgão no prazo e com os papéis certos.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Jornada e banco de horas" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-banco-de-horas"></use></svg>
+                <h3>Jornada e banco de horas</h3>
+                <p>Controle de ponto, escalas, intervalos e compensação.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Adicionais e benefícios" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-adicionais"></use></svg>
+                <h3>Adicionais e benefícios</h3>
+                <p>O que é devido, para quem e como registrar na folha.</p>
+              </a>
+            </li>
+            <li data-revela>
+              <a class="cartao" href="#triagem" data-assunto="Terceirizados e prestadores" data-track="situacao">
+                <svg class="icone" aria-hidden="true"><use href="#i-terceirizados"></use></svg>
+                <h3>Terceirizados e prestadores</h3>
+                <p>Contratar serviços de terceiros com menos exposição.</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         4. FAIXA DE PRAZO
+         ============================================================ -->
+    <section class="prazo" aria-label="Prazo legal">
+      <div class="container prazo__grade">
+        <div data-revela>
+          <h2 class="prazo__frase troca">
+            <span data-only="trabalhador">Depois que o contrato termina, o prazo para buscar seus direitos é de 2 anos.</span>
+            <span data-only="empresa">Um passivo trabalhista pode ser cobrado até 2 anos depois do desligamento. Prevenir custa menos.</span>
+          </h2>
+        </div>
+
+        <div class="prazo__lado" data-revela>
+          <!-- Régua do prazo: apenas ilustra os 2 anos citados na frase -->
+          <div class="regua" aria-hidden="true">
+            <span>Fim do contrato</span>
+            <span>1 ano</span>
+            <span>2 anos</span>
+          </div>
+          <a class="botao botao--escuro" href="#triagem" data-track="cta_prazo">Conferir meu prazo</a>
+          <p class="nota">Conteúdo informativo. Cada caso exige análise individual.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         5. COMO É O ATENDIMENTO
+         A linha entre os números se preenche conforme a rolagem.
+         ============================================================ -->
+    <section class="secao" id="como-funciona" aria-labelledby="passos-titulo">
+      <div class="container">
+        <div class="secao__topo" data-revela>
+          <h2 class="titulo" id="passos-titulo">Como é o atendimento</h2>
+        </div>
+
+        <ol class="passos">
+          <li class="passo">
+            <span class="passo__numero" aria-hidden="true">1</span>
+            <div data-revela>
+              <h3>Você conta o caso</h3>
+              <p>Pelo formulário ou direto no WhatsApp. Leva cerca de um minuto.</p>
+            </div>
+          </li>
+          <li class="passo">
+            <span class="passo__numero" aria-hidden="true">2</span>
+            <div data-revela>
+              <h3>Analisamos com cuidado</h3>
+              <p>Um advogado estuda as informações e os documentos que você tiver.</p>
+            </div>
+          </li>
+          <li class="passo">
+            <span class="passo__numero" aria-hidden="true">3</span>
+            <div data-revela>
+              <h3>Explicamos seus caminhos</h3>
+              <p>Você entende riscos, prazos e possibilidades, sem promessa de resultado.</p>
+            </div>
+          </li>
+          <li class="passo">
+            <span class="passo__numero" aria-hidden="true">4</span>
+            <div data-revela>
+              <h3>Você decide, nós acompanhamos</h3>
+              <p>Se seguir conosco, os honorários ficam combinados em contrato, por escrito.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         6. DIFERENCIAIS (seção escura)
+         ============================================================ -->
+    <section class="secao diferenciais" aria-labelledby="diferenciais-titulo">
+      <div class="container">
+        <div class="secao__topo" data-revela>
+          <h2 class="titulo" id="diferenciais-titulo">Atuamos nos dois lados da relação de trabalho.</h2>
+        </div>
+
+        <div class="lados" data-linhas>
+          <div class="lado" data-revela>
+            <h3>Para o trabalhador</h3>
+            <ul>
+              <li>Direito do trabalho e previdenciário</li>
+              <li>Verbas, adicionais, jornada e vínculo</li>
+              <li>Benefícios, aposentadoria e revisões no INSS</li>
+            </ul>
+          </div>
+          <div class="lado" data-revela>
+            <h3>Para a empresa</h3>
+            <ul>
+              <li>Consultoria preventiva e diagnóstico de risco</li>
+              <li>Defesa em reclamações e fiscalizações</li>
+              <li>Contratos, políticas internas e orientação ao RH</li>
+            </ul>
+          </div>
+        </div>
+
+        <dl class="principios">
+          <div data-revela>
+            <dt>Atendimento direto</dt>
+            <dd>Você fala com quem cuida do seu caso.</dd>
+          </div>
+          <div data-revela>
+            <dt>Honorários transparentes</dt>
+            <dd>Valores e condições combinados por escrito antes de começar.</dd>
+          </div>
+          <div data-revela>
+            <dt>Sigilo profissional</dt>
+            <dd>O que você conta fica entre você e o escritório.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         7. QUEM SOMOS
+         ============================================================ -->
+    <section class="secao" id="quem-somos" aria-labelledby="quem-titulo">
+      <div class="container quem">
+
+        <!-- Foto do Dr. Alexandre. Para trocar, mantenha a proporção 4:5 (em pé). -->
+        <div class="quem__foto" data-revela>
+          <picture>
+            <source type="image/webp" srcset="assets/fotos/dr-alexandre-p.webp 480w, assets/fotos/dr-alexandre.webp 819w" sizes="(min-width: 960px) 420px, (min-width: 720px) 38vw, 90vw">
+            <img src="assets/fotos/dr-alexandre.jpg" width="819" height="1024" loading="lazy" alt="Dr. Alexandre Gustavo Melo da Silva, de terno azul e braços cruzados, em frente a uma estante de livros">
+          </picture>
+        </div>
+
+        <div class="quem__conteudo">
+          <h2 class="titulo" id="quem-titulo" data-revela>Quem somos</h2>
+
+          <div class="quem__bloco" data-revela>
+            <h3>Missão</h3>
+            <p>Oferecer assessoria e representação jurídica sólida e com domínio técnico nas áreas trabalhista, cível, empresarial e previdenciária.</p>
+          </div>
+
+
+          <div class="quem__bloco" data-revela>
+            <h3>Valores</h3>
+            <p><strong>Ética e excelência técnica:</strong> atuação transparente, pautada no sigilo profissional, na prevenção de riscos e na construção de soluções duradouras, para pessoas físicas e jurídicas.</p>
+          </div>
+        </div>
+
+        <ul class="socios" aria-label="Sócios do escritório">
+          <li data-revela>
+            <strong>Dr. Alexandre Gustavo Melo da Silva</strong>
+            <span>OAB/SP 504.969</span>
+          </li>
+          <li data-revela>
+            <strong>Dra. Letícia Fernandes Santos</strong>
+            <span>OAB/SP 431.260</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         8. ATENDIMENTO: formulário de triagem em 3 etapas
+         A lógica está em js/main.js, seção "Formulário".
+         ============================================================ -->
+    <section class="secao triagem" id="triagem" aria-labelledby="triagem-titulo">
+      <div class="container triagem__grade">
+
+        <div class="triagem__intro" data-revela>
+          <h2 class="titulo" id="triagem-titulo">Conte o que está acontecendo em três respostas</h2>
+          <p>No final, o WhatsApp abre com a mensagem pronta e organizada para o advogado. É&nbsp;só&nbsp;enviar.</p>
+          <p class="triagem__sigilo">
+            <svg class="icone" aria-hidden="true"><use href="#i-sigilo"></use></svg>
+            Suas informações são confidenciais.
+          </p>
+        </div>
+
+        <form class="formulario" id="formulario" action="https://wa.me/5511996640520" method="get" novalidate>
+
+          <!-- Seletor de público, sincronizado com o do hero -->
+          <fieldset class="seletor seletor--form">
+            <legend class="so-leitor">Para quem é o atendimento?</legend>
+            <span class="seletor__indicador" aria-hidden="true"></span>
+            <label class="seletor__opcao">
+              <input type="radio" name="publico" value="trabalhador" data-seletor checked>
+              <span>Sou trabalhador</span>
+            </label>
+            <label class="seletor__opcao">
+              <input type="radio" name="publico" value="empresa" data-seletor>
+              <span>Tenho uma empresa</span>
+            </label>
+          </fieldset>
+
+          <!-- Barra de progresso -->
+          <div class="etapas-progresso">
+            <p id="etapa-texto" aria-live="polite">Etapa 1 de 3</p>
+            <div class="etapas-progresso__trilho" aria-hidden="true"><span></span></div>
+          </div>
+
+          <div class="etapas">
+
+            <!-- ETAPA 1: assunto -->
+            <fieldset class="etapa ativa" data-etapa="1" aria-describedby="erro-assunto">
+              <legend tabindex="-1">Qual é o assunto?</legend>
+              <div class="troca">
+                <div class="opcoes" data-only="trabalhador">
+                  <label class="opcao"><input type="radio" name="assunto" value="Demissão e verbas rescisórias"><span>Demissão e verbas rescisórias</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Horas extras e jornada"><span>Horas extras e jornada</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Insalubridade ou periculosidade"><span>Insalubridade ou periculosidade</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Acidente ou doença do trabalho"><span>Acidente ou doença do trabalho</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Benefício do INSS negado"><span>Benefício do INSS negado</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Aposentadoria"><span>Aposentadoria</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Trabalho sem carteira assinada"><span>Trabalho sem carteira assinada</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Assédio ou pressão"><span>Assédio ou pressão</span></label>
+                  <label class="opcao opcao--larga"><input type="radio" name="assunto" value="Outro assunto"><span>Outro assunto</span></label>
+                </div>
+                <div class="opcoes" data-only="empresa">
+                  <label class="opcao"><input type="radio" name="assunto" value="Recebi uma reclamação trabalhista"><span>Recebi uma reclamação trabalhista</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Prevenção de ações"><span>Prevenção de ações</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Contratos e rotinas de RH"><span>Contratos e rotinas de RH</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Demissões e reestruturação"><span>Demissões e reestruturação</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Fiscalização ou notificação"><span>Fiscalização ou notificação</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Jornada e banco de horas"><span>Jornada e banco de horas</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Adicionais e benefícios"><span>Adicionais e benefícios</span></label>
+                  <label class="opcao"><input type="radio" name="assunto" value="Terceirizados e prestadores"><span>Terceirizados e prestadores</span></label>
+                  <label class="opcao opcao--larga"><input type="radio" name="assunto" value="Outro assunto"><span>Outro assunto</span></label>
+                </div>
+              </div>
+              <p class="erro" id="erro-assunto" role="alert"></p>
+              <div class="etapa__acoes">
+                <button class="botao botao--principal" type="button" data-avancar>Continuar</button>
+              </div>
+            </fieldset>
+
+            <!-- ETAPA 2: momento -->
+            <fieldset class="etapa" data-etapa="2" aria-describedby="erro-momento">
+              <legend tabindex="-1">Em que momento você está?</legend>
+              <p class="etapa__resumo" data-resumo hidden></p>
+              <div class="troca">
+                <div class="opcoes" data-only="trabalhador">
+                  <label class="opcao"><input type="radio" name="momento" value="Ainda trabalho na empresa"><span>Ainda trabalho na empresa</span></label>
+                  <label class="opcao"><input type="radio" name="momento" value="Fui desligado há menos de 2 anos"><span>Fui desligado há menos de 2 anos</span></label>
+                  <label class="opcao"><input type="radio" name="momento" value="Fui desligado há mais de 2 anos"><span>Fui desligado há mais de 2 anos</span></label>
+                  <label class="opcao"><input type="radio" name="momento" value="Ainda não sei informar"><span>Ainda não sei informar</span></label>
+                </div>
+                <div class="opcoes" data-only="empresa">
+                  <label class="opcao"><input type="radio" name="momento" value="Já existe ação ou notificação"><span>Já existe ação ou notificação</span></label>
+                  <label class="opcao"><input type="radio" name="momento" value="Quero prevenir antes de acontecer"><span>Quero prevenir antes de acontecer</span></label>
+                  <label class="opcao"><input type="radio" name="momento" value="Vou tomar uma decisão em breve"><span>Vou tomar uma decisão em breve</span></label>
+                  <label class="opcao"><input type="radio" name="momento" value="Preciso de orientação geral"><span>Preciso de orientação geral</span></label>
+                </div>
+              </div>
+              <p class="erro" id="erro-momento" role="alert"></p>
+              <div class="etapa__acoes">
+                <button class="botao botao--principal" type="button" data-avancar>Continuar</button>
+                <button class="botao botao--texto" type="button" data-voltar>Voltar</button>
+              </div>
+            </fieldset>
+
+            <!-- ETAPA 3: contato -->
+            <fieldset class="etapa" data-etapa="3">
+              <legend tabindex="-1">Para quem enviamos a análise?</legend>
+
+              <div class="campo">
+                <label for="nome">Nome</label>
+                <input id="nome" name="nome" type="text" autocomplete="name" maxlength="80" required aria-describedby="erro-nome">
+                <p class="erro" id="erro-nome" role="alert"></p>
+              </div>
+
+              <div class="campo">
+                <label for="telefone">WhatsApp com DDD</label>
+                <input id="telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(11) 90000-0000" required aria-describedby="erro-telefone">
+                <p class="erro" id="erro-telefone" role="alert"></p>
+              </div>
+
+              <div class="campo">
+                <label class="consentimento">
+                  <input id="consentimento" name="consentimento" type="checkbox" required aria-describedby="erro-consentimento">
+                  <span>Concordo em ser contatado pela Melo&amp;Fernandes e que meus dados sejam usados apenas para atender este pedido, conforme a LGPD.</span>
+                </label>
+                <p class="erro" id="erro-consentimento" role="alert"></p>
+              </div>
+
+              <div class="etapa__acoes">
+                <button class="botao botao--principal" type="submit">Enviar pelo WhatsApp</button>
+                <button class="botao botao--texto" type="button" data-voltar>Voltar</button>
+              </div>
+            </fieldset>
+
+            <!-- CONFIRMAÇÃO -->
+            <div class="etapa etapa--final" data-etapa="4">
+              <svg class="check" viewBox="0 0 64 64" aria-hidden="true">
+                <circle cx="32" cy="32" r="30"></circle>
+                <path d="M20 33l8.5 8.5L45 25"></path>
+              </svg>
+              <h3 tabindex="-1" id="confirmacao-titulo">Mensagem pronta. Falta só enviar.</h3>
+              <p>O WhatsApp abre em instantes com as suas respostas. Se não abrir, use o botão abaixo.</p>
+              <div class="etapa__acoes">
+                <a class="botao botao--principal" id="abrir-whatsapp" href="https://wa.me/5511996640520?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Melo%26Fernandes%20e%20gostaria%20de%20falar%20com%20um%20advogado." target="_blank" rel="noopener" data-track="whatsapp_reserva">Abrir WhatsApp</a>
+                <button class="botao botao--texto" type="button" data-recomecar>Responder de novo</button>
+              </div>
+            </div>
+
+          </div>
+
+          <noscript><p>Para usar o formulário, ative o JavaScript. Se preferir, <a href="https://wa.me/5511996640520?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Melo%26Fernandes%20e%20gostaria%20de%20falar%20com%20um%20advogado.">chame direto no WhatsApp</a>.</p></noscript>
+        </form>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         9. DÚVIDAS FREQUENTES
+         <details> abre e fecha sozinho; o JavaScript só anima.
+         ============================================================ -->
+    <section class="secao" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div class="container duvidas">
+        <div class="duvidas__lado">
+          <h2 class="titulo" id="duvidas-titulo" data-revela>Dúvidas frequentes</h2>
+          <div class="duvidas__figura" data-revela>
+            <picture>
+              <source srcset="assets/personagem/personagem-pensativo.webp" type="image/webp">
+              <img src="assets/personagem/personagem-pensativo.png" width="422" height="1203" loading="lazy" alt="">
+            </picture>
+          </div>
+        </div>
+
+        <div class="faq" data-revela>
+          <details>
+            <summary>Qual é o prazo para buscar direitos trabalhistas?</summary>
+            <div class="faq__resposta">
+              <p>São 2 anos depois do fim do contrato. Dentro desse prazo, é possível cobrar os últimos 5 anos de trabalho, contados da data em que a ação é apresentada. Pedidos ao INSS seguem prazos próprios.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Como funcionam os honorários?</summary>
+            <div class="faq__resposta">
+              <p>São combinados com você antes de qualquer medida e registrados em contrato, por escrito. Você só decide depois de entender as condições.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Preciso levar documentos?</summary>
+            <div class="faq__resposta">
+              <p>Para a primeira conversa, não. Se já tiver, separe carteira de trabalho, holerites, termo de rescisão, cartas do INSS ou notificações. O advogado orienta o que falta para o seu caso.</p>
+            </div>
+          </details>
+          <details>
+            <summary>O escritório atende empresas e trabalhadores?</summary>
+            <div class="faq__resposta">
+              <p>Sim, sempre em casos distintos e com ética profissional. Antes de assumir um caso, verificamos se existe conflito de interesses.</p>
+            </div>
+          </details>
+          <details>
+            <summary>A empresa pode contratar só a consultoria preventiva?</summary>
+            <div class="faq__resposta">
+              <p>Pode. A consultoria funciona de forma independente da defesa em processos e é definida conforme a rotina e o tamanho da empresa.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Meu atendimento é sigiloso?</summary>
+            <div class="faq__resposta">
+              <p>Sim. O sigilo é um dever do advogado e vale desde a primeira conversa, mesmo que você decida não seguir com o escritório.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         10. CHAMADA FINAL
+         ============================================================ -->
+    <section class="final" aria-labelledby="final-titulo">
+      <div class="container final__grade">
+        <div class="final__texto" data-revela>
+          <h2 class="titulo titulo--grande troca" id="final-titulo">
+            <span data-only="trabalhador">Quanto antes você souber onde está, melhor decide o próximo passo.</span>
+            <span data-only="empresa">Resolver hoje costuma custar menos do que explicar depois.</span>
+          </h2>
+          <div class="final__botoes">
+            <a class="botao botao--principal" href="#triagem" data-track="cta_final">Analisar meu caso</a>
+            <a class="botao botao--contorno" href="https://wa.me/5511996640520?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Melo%26Fernandes%20e%20gostaria%20de%20falar%20com%20um%20advogado." target="_blank" rel="noopener" data-whatsapp="final" data-track="whatsapp_final">Chamar no WhatsApp</a>
+          </div>
+        </div>
+        <div class="final__figura" data-revela>
+          <picture>
+            <source srcset="assets/personagem/personagem-cartao.webp" type="image/webp">
+            <img src="assets/personagem/personagem-cartao.png" width="728" height="981" loading="lazy" alt="Personagem do escritório mostrando o cartão de visita da Melo &amp; Fernandes">
+          </picture>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ============================================================
+       11. RODAPÉ
+       ============================================================ -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__grade">
+        <div>
+          <picture>
+            <source srcset="assets/logos/logo-claro.webp" type="image/webp">
+            <img class="rodape__logo" src="assets/logos/logo-claro.png" width="958" height="360" loading="lazy" alt="Melo &amp; Fernandes Advocacia e Consultoria">
+          </picture>
+          <p>Advocacia trabalhista e previdenciária para trabalhadores e empresas.</p>
+          <p class="rodape__areas">Áreas de atuação: trabalhista, previdenciário, cível, família e consultoria empresarial.</p>
+        </div>
+
+        <address class="rodape__contato">
+          <a class="link" href="https://wa.me/5511996640520?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Melo%26Fernandes%20e%20gostaria%20de%20falar%20com%20um%20advogado." target="_blank" rel="noopener" data-whatsapp="rodape" data-track="whatsapp_rodape">WhatsApp (11) 99664-0520</a>
+          <a class="link" href="https://www.instagram.com/meloefernandesadv/" target="_blank" rel="noopener" data-track="instagram">@meloefernandesadv</a>
+          <a class="rodape__endereco" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Bar%C3%A3o+de+Teff%C3%A9%2C+1000%2C+Jundia%C3%AD+-+SP" target="_blank" rel="noopener" data-track="mapa">
+            R. Barão de Teffé, 1000<br>
+            Ed. Campos Elizios, Sala 131<br>
+            Jd. Ana Maria, Jundiaí, SP
+            <span>Ver no mapa</span>
+          </a>
+        </address>
+
+        <ul class="rodape__advogados">
+          <li>
+            Dr. Alexandre Gustavo Melo da Silva
+            <span>OAB/SP 504.969</span>
+            <a class="link" href="mailto:alexandregustavo53@gmail.com?subject=Contato%20pelo%20site%20Melo%20%26%20Fernandes&amp;body=Ol%C3%A1%2C%20Dr.%20Alexandre.%0D%0A%0D%0AVim%20pelo%20site%20da%20Melo%20%26%20Fernandes%20e%20gostaria%20de%20falar%20sobre%3A%0D%0A%0D%0A%0D%0AMeu%20nome%3A%0D%0AMeu%20telefone%3A%0D%0A" data-track="email">alexandregustavo53@gmail.com</a>
+          </li>
+          <li>
+            Dra. Letícia Fernandes Santos
+            <span>OAB/SP 431.260</span>
+            <a class="link" href="mailto:leticiafernandess@aasp.org.br?subject=Contato%20pelo%20site%20Melo%20%26%20Fernandes&amp;body=Ol%C3%A1%2C%20Dra.%20Let%C3%ADcia.%0D%0A%0D%0AVim%20pelo%20site%20da%20Melo%20%26%20Fernandes%20e%20gostaria%20de%20falar%20sobre%3A%0D%0A%0D%0A%0D%0AMeu%20nome%3A%0D%0AMeu%20telefone%3A%0D%0A" data-track="email">leticiafernandess@aasp.org.br</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="rodape__legal">
+        <p>Este site tem caráter exclusivamente informativo, conforme o Provimento 205/2021 do Conselho Federal da OAB. Não há promessa de resultado, e cada caso exige análise individual.</p>
+        <p>© 2026 Melo &amp; Fernandes Advocacia e Consultoria. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       12. BOTÕES FIXOS E ÍCONES
+       ============================================================ -->
+
+  <!-- Barra de ação no celular (some enquanto o formulário está na tela) -->
+  <div class="barra-movel" data-fixo>
+    <a class="botao botao--principal" href="#triagem" data-track="cta_barra">Falar com um advogado</a>
+    <a class="botao botao--escuro barra-movel__whats" href="https://wa.me/5511996640520?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Melo%26Fernandes%20e%20gostaria%20de%20falar%20com%20um%20advogado." target="_blank" rel="noopener" data-whatsapp="barra" data-track="whatsapp_barra" aria-label="Chamar no WhatsApp">
+      <svg class="icone" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+    </a>
+  </div>
+
+  <!-- Botão flutuante no tablet e no computador -->
+  <a class="flutuante" data-fixo href="https://wa.me/5511996640520?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Melo%26Fernandes%20e%20gostaria%20de%20falar%20com%20um%20advogado." target="_blank" rel="noopener" data-whatsapp="flutuante" data-track="whatsapp_flutuante" aria-label="Chamar no WhatsApp">
+    <svg class="icone" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+  </a>
+
+  <!-- Ícones em SVG. Para usar: <svg class="icone"><use href="#i-nome"></use></svg> -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-demissao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m16 17 5-5-5-5" /><path d="M21 12H9" /><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /></symbol>
+    <symbol id="i-jornada" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></symbol>
+    <symbol id="i-insalubridade" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2" /><path d="M12 8a4 4 0 0 0-1.645 7.647" /><path d="M2 12h2" /><path d="M20 14.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z" /><path d="m4.93 4.93 1.41 1.41" /><path d="m6.34 17.66-1.41 1.41" /></symbol>
+    <symbol id="i-acidente" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /><path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" /></symbol>
+    <symbol id="i-inss" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="m9 15 2 2 4-4" /></symbol>
+    <symbol id="i-aposentadoria" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22h14" /><path d="M5 2h14" /><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22" /><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" /></symbol>
+    <symbol id="i-sem-carteira" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 19a4 4 0 0 0-8 0" /><path d="M16 10h2" /><path d="M16 14h2" /><circle cx="9" cy="12" r="3" /><rect x="2" y="5" width="20" height="14" rx="2" /></symbol>
+    <symbol id="i-assedio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /><path d="M12 8v4" /><path d="M12 16h.01" /></symbol>
+    <symbol id="i-reclamacao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M12 9v4" /><path d="M12 17h.01" /></symbol>
+    <symbol id="i-prevencao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></symbol>
+    <symbol id="i-contratos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></symbol>
+    <symbol id="i-desligamentos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><path d="M16 3.128a4 4 0 0 1 0 7.744" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><circle cx="9" cy="7" r="4" /></symbol>
+    <symbol id="i-fiscalizacao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></symbol>
+    <symbol id="i-banco-de-horas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M14.5 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v4.512" /><path d="M7 15.5v1.7l1 .625" /><circle cx="7" cy="17" r="5" /></symbol>
+    <symbol id="i-adicionais" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" /><path d="M12 18V6" /></symbol>
+    <symbol id="i-terceirizados" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3" /><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" /><path d="m21 3 1 11h-2" /><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" /><path d="M3 4h8" /></symbol>
+    <symbol id="i-sigilo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></symbol>
+    <symbol id="i-usuario" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5" /><path d="M20 21a8 8 0 0 0-16 0" /></symbol>
+    <symbol id="i-conversa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  </svg>
+</body>
+
+</html>
