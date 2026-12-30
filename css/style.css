@@ -1,22 +1,22 @@
 /* ==================================================================
    MELO & FERNANDES ADVOCACIA E CONSULTORIA
-   Folha de estilo da landing page
+   Base visual e página inicial (as demais páginas usam também paginas.css)
 
    ÍNDICE
     1. Fontes                    11. Diferenciais
-    2. Variáveis                 12. Quem somos
+    2. Variáveis                 12. (em paginas.css)
     3. Base                      13. Formulário
     4. Utilitários               14. Dúvidas
     5. Troca de público          15. Chamada final
-    6. Botões e links            16. Rodapé
+    6. Botões e links            16. (em paginas.css)
     7. Cabeçalho e menu          17. Botões fixos
     8. Hero                      18. Animações de entrada
     9. Situações                 19. Hovers (só com mouse)
    10. Prazo e passos            20. Movimento reduzido
 
    PONTOS DE QUEBRA (sempre do celular para telas maiores)
-   380 celular comum | 720 tablet | 860 menu aberto
-   960 computador    | 1100 computador largo | 1500 tela grande
+   380 celular comum | 720 tablet | 860 tablet deitado
+   960 computador    | 1100 menu aberto    | 1500 tela grande
    ================================================================== */
 
 
@@ -528,7 +528,7 @@ html[data-publico="empresa"] .seletor__indicador { transform: translateX(100%); 
   font-weight: 500;
 }
 
-@media (max-width: 859.98px) {
+@media (max-width: 1099.98px) {
   .menu { display: none; }
 
   .js .menu {
@@ -567,7 +567,7 @@ html[data-publico="empresa"] .seletor__indicador { transform: translateX(100%); 
   .menu-botao { order: 3; }
 }
 
-@media (min-width: 860px) {
+@media (min-width: 1100px) {
   .js .menu-botao { display: none; }
   .menu { gap: 30px; margin-right: 18px; }
   .cabecalho__logo img { width: 164px; }
@@ -1155,78 +1155,6 @@ html[data-publico="empresa"] .seletor__indicador { transform: translateX(100%); 
 
 
 /* ==================================================================
-   12. QUEM SOMOS
-   ================================================================== */
-.quem {
-  display: grid;
-  gap: 40px;
-}
-
-/* A foto se apoia na linha dourada, logo acima do nome */
-.quem__foto {
-  order: 1;
-  border-bottom: 1.5px solid var(--linha);
-}
-
-.quem__foto img { width: 100%; }
-
-.quem__bloco { margin-top: 28px; }
-
-.quem__bloco p {
-  max-width: 36em;
-  margin-top: 8px;
-}
-
-.quem__bloco strong { font-weight: 600; }
-
-.socios {
-  order: 2;
-  display: grid;
-  gap: 22px;
-}
-
-.socios strong {
-  display: block;
-  color: var(--grafite);
-  font-size: var(--t-h3);
-  font-weight: 600;
-  line-height: 1.25;
-}
-
-.socios span { color: var(--dourado-texto); }
-
-@media (min-width: 720px) {
-  .quem {
-    grid-template-columns: minmax(200px, 5fr) 7fr;
-    gap: 0 clamp(48px, 7vw, 96px);
-  }
-
-  .quem__foto {
-    order: 0;
-    align-self: end;
-    border: 0;
-  }
-
-  .quem__conteudo {
-    align-self: center;
-    padding-bottom: 48px;
-  }
-
-  .socios {
-    grid-column: 1 / -1;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    padding-top: 32px;
-    border-top: 1.5px solid var(--linha);
-  }
-}
-
-@media (min-width: 960px) {
-  .socios { grid-template-columns: 5fr 7fr; gap: clamp(48px, 7vw, 96px); }
-}
-
-
-/* ==================================================================
    13. FORMULÁRIO
    ================================================================== */
 .triagem { background: var(--painel); }
@@ -1607,87 +1535,6 @@ html:not(.js) .etapa--final { display: none; }
 
   .final__botoes .botao { flex: 0 1 auto; }
   .final__figura img { width: min(100%, 23.75rem); }
-}
-
-
-/* ==================================================================
-   16. RODAPÉ
-   ================================================================== */
-.rodape {
-  padding-block: 56px calc(108px + env(safe-area-inset-bottom));
-  background: var(--grafite);
-  color: var(--painel);
-}
-
-.rodape__grade {
-  display: grid;
-  gap: 32px;
-}
-
-.rodape__logo {
-  width: 200px;
-  margin-bottom: 20px;
-}
-
-.rodape__contato {
-  display: grid;
-  justify-items: start;
-  align-content: start;
-  font-style: normal;
-}
-
-.rodape__areas { margin-top: 12px; }
-
-.rodape__endereco {
-  display: block;
-  margin-top: 10px;
-  line-height: 1.5;
-  text-decoration: none;
-}
-
-.rodape__endereco span {
-  display: block;
-  padding-block: 8px;
-  text-decoration: underline;
-  text-decoration-color: var(--linha);
-  text-underline-offset: 5px;
-}
-
-.rodape__advogados {
-  display: grid;
-  align-content: start;
-  gap: 14px;
-}
-
-.rodape__advogados span { display: block; }
-
-.rodape__advogados .link {
-  display: flex;
-  width: fit-content;
-}
-
-.rodape__legal {
-  display: grid;
-  gap: 12px;
-  margin-top: 40px;
-  padding-top: 28px;
-  border-top: 1.5px solid var(--linha);
-  font-size: var(--t-pequeno);
-}
-
-.rodape__legal p { max-width: 62em; }
-
-@media (min-width: 720px) {
-  .rodape { padding-bottom: 56px; }
-  .rodape__grade { grid-template-columns: 1fr 1fr; }
-  .rodape__legal { padding-right: 88px; }
-}
-
-@media (min-width: 960px) {
-  .rodape__grade {
-    grid-template-columns: 5fr 3fr 4fr;
-    gap: 56px;
-  }
 }
 
 

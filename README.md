@@ -1,31 +1,33 @@
 # Melo & Fernandes Advocacia e Consultoria
 
-Landing page institucional do escritório Melo & Fernandes, em Jundiaí (SP), com atuação trabalhista e previdenciária para trabalhadores e empresas.
+Site institucional do escritório Melo & Fernandes, em Jundiaí (SP), com atuação trabalhista, previdenciária, cível, de família e em consultoria empresarial.
 
 **Site:** https://ricparolin.github.io/melo-fernandes-advocacia/
 
-## Sobre o projeto
+## Páginas
 
-O visitante escolhe o seu perfil, encontra a situação mais próxima da sua e responde uma triagem de três etapas. No final, o WhatsApp abre com a mensagem organizada para o advogado.
-
-- Conteúdo próprio para cada público, trocado sem recarregar a página
-- Triagem com validação, máscara de telefone e consentimento conforme a LGPD
-- Layout adaptado para celular, tablet, computador e monitores grandes
-- Navegação por teclado, foco visível e suporte a movimento reduzido
-- Dados estruturados e metadados de compartilhamento
+| Página | Arquivo |
+| --- | --- |
+| Início | `index.html` |
+| O escritório | `escritorio.html` |
+| Áreas de atuação | `areas-de-atuacao.html` e pasta `areas/` |
+| Artigos | `artigos.html` e pasta `artigos/` |
+| Dúvidas frequentes | `duvidas.html` |
+| Contato | `contato.html` |
+| Política de privacidade | `politica-de-privacidade.html` |
+| Página não encontrada | `404.html` |
 
 ## Tecnologia
 
 HTML, CSS e JavaScript puros, sem frameworks, dependências ou etapa de build. A fonte Jost é servida pelo próprio site.
 
-## Estrutura
-
 ```
-index.html          Conteúdo e estrutura
-css/style.css       Identidade visual, layout e animações
-js/main.js          Configuração, triagem e interações
+css/style.css       Base visual e página inicial
+css/paginas.css     Páginas internas, menu e rodapé
+js/config.js        Configuração: WhatsApp, mensagens e rastreamento
+js/main.js          Menu, animações e troca de público
+js/formulario.js    Triagem em três etapas
 assets/             Imagens, logos, fontes e favicon
-site.webmanifest    Nome e ícones do site
 ```
 
 ## Executar localmente
@@ -38,23 +40,28 @@ python3 -m http.server 8000
 
 Acesse http://localhost:8000.
 
-## Configuração
+## Manutenção
 
-Os ajustes mais comuns ficam no objeto `CONFIG`, no início de `js/main.js`:
+**WhatsApp e mensagens.** Edite `js/config.js`. As mensagens da página inicial variam por botão e por público; as demais, por página.
 
-| Chave | Função |
+**Fotos dos advogados.** Substitua os arquivos em `assets/fotos`, mantendo os nomes e a proporção 4:5:
+
+| Arquivo | Tamanho |
 | --- | --- |
-| `whatsappNumber` | Número que recebe as mensagens |
-| `mensagens` | Texto inicial de cada botão, por público |
-| `leadEndpoint` | Endereço opcional para receber cópia dos contatos |
-| `atrasoWhatsApp` | Intervalo até a abertura do WhatsApp |
-| `rastreamento` | Google Tag Manager e pixel da Meta |
+| `nome.jpg` e `nome.webp` | 819 x 1024 |
+| `nome-p.webp` | 480 x 600 |
 
-Para abrir direto na versão para empresas, use `?publico=empresa` no fim do endereço.
+**Cabeçalho e rodapé.** São iguais em todas as páginas. Ao alterar um item, use a busca do editor para substituir em toda a pasta.
+
+**Novo artigo.** Copie um arquivo da pasta `artigos/`, altere título, descrição, texto, fontes e datas, e inclua o cartão em `artigos.html` e o endereço em `sitemap.xml`.
+
+**Links diretos.** `contato.html?area=familia` abre o formulário com o assunto escolhido. Valores: `trabalhista`, `previdenciario`, `consultoria-empresarial`, `familia` e `civel`. Na página inicial, `?publico=empresa` abre a versão para empresas.
+
+**Domínio próprio.** Substitua `https://ricparolin.github.io/melo-fernandes-advocacia/` em toda a pasta e ajuste o `<base>` do `404.html` para `/`.
 
 ## Publicação
 
-O site é publicado pelo GitHub Pages a partir da raiz da branch `main`. Cada envio para essa branch atualiza a página.
+O site é publicado pelo GitHub Pages a partir da raiz da branch `main`. Cada envio para essa branch atualiza as páginas.
 
 ## Direitos
 
